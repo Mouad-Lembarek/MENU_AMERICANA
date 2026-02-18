@@ -1,9 +1,24 @@
-/* Menu La Madeleine - Design Élégant Inspiré Espace Hassan */
+/* Americana Brunch & Cake - Menu - Style americanabrunchcake.com - Page centrée */
+/* Bloc menu centré : marges égales gauche et droite */
 .page-content {
   padding: 0;
   background: #ffffff;
   min-height: 100vh;
   font-family: 'Georgia', serif;
+  max-width: 1400px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.06);
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+@media (max-width: 480px) {
+  .page-content {
+    box-shadow: none;
+  }
 }
 
 /* Header du menu */
@@ -13,7 +28,7 @@
   background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
   position: relative;
   overflow: hidden;
-  border-bottom: 1px solid rgba(116, 29, 45, 0.1);
+  border-bottom: 1px solid rgba(30, 58, 95, 0.1);
 }
 
 .menu-header::before {
@@ -23,13 +38,13 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #741D2D, #c97c5d, #d4af37);
+  background: linear-gradient(90deg, #1e3a5f, #3182ce, #63b3ed);
 }
 
 .menu-brand {
   font-family: 'Playfair Display', 'Georgia', serif;
   font-size: 2.8rem;
-  color: #741D2D;
+  color: #1e3a5f;
   margin-bottom: 15px;
   font-style: italic;
   font-weight: 400;
@@ -40,7 +55,7 @@
   font-family: 'Montserrat', 'Arial', sans-serif;
   font-size: 1.2rem;
   font-weight: 300;
-  color: #8b7355;
+  color: #4a5568;
   text-transform: uppercase;
   letter-spacing: 6px;
   margin: 0;
@@ -55,7 +70,7 @@
   transform: translateX(-50%);
   width: 60px;
   height: 2px;
-  background: linear-gradient(90deg, #741D2D, #c97c5d);
+  background: linear-gradient(90deg, #1e3a5f, #3182ce);
 }
 
 /* Navigation des catégories */
@@ -66,7 +81,7 @@
   margin: 0;
   padding: 25px 20px;
   background: rgba(255, 255, 255, 0.95);
-  border-bottom: 1px solid rgba(116, 29, 45, 0.1);
+  border-bottom: 1px solid rgba(30, 58, 95, 0.1);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -80,7 +95,7 @@
   font-family: 'Montserrat', 'Arial', sans-serif;
   font-size: 0.9rem;
   font-weight: 500;
-  color: #8b7355;
+  color: #4a5568;
   cursor: pointer;
   padding: 15px 25px;
   position: relative;
@@ -91,8 +106,8 @@
 }
 
 .menu-category-btn.selected {
-  color: #741D2D;
-  background: rgba(116, 29, 45, 0.05);
+  color: #1e3a5f;
+  background: rgba(30, 58, 95, 0.05);
   font-weight: 600;
 }
 
@@ -101,7 +116,7 @@
   display: block;
   height: 2px;
   width: 60%;
-  background: linear-gradient(90deg, #741D2D, #c97c5d);
+  background: linear-gradient(90deg, #1e3a5f, #3182ce);
   border-radius: 1px;
   position: absolute;
   left: 20%;
@@ -109,8 +124,8 @@
 }
 
 .menu-category-btn:hover {
-  color: #741D2D;
-  background: rgba(116, 29, 45, 0.03);
+  color: #1e3a5f;
+  background: rgba(30, 58, 95, 0.03);
   transform: translateY(-1px);
 }
 
@@ -137,7 +152,7 @@
 }
 
 .boissons-category-title {
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 3rem;
   font-weight: 300;
   font-family: 'Playfair Display', 'Times New Roman', serif;
@@ -156,12 +171,12 @@
   margin-bottom: 40px;
   border-radius: 15px;
   box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-  border: 1px solid rgba(201, 124, 93, 0.1);
+  border: 1px solid rgba(49, 130, 206, 0.1);
 }
 
 .family-nav-title {
   text-align: center;
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 1.4rem;
   font-weight: 600;
   font-family: 'Playfair Display', serif;
@@ -180,10 +195,10 @@
 
 .family-nav-btn {
   padding: 12px 8px;
-  background: linear-gradient(135deg, #F8F2ED 0%, rgba(201, 124, 93, 0.05) 100%);
-  border: 1px solid rgba(201, 124, 93, 0.15);
+  background: linear-gradient(135deg, #e8f4fc 0%, rgba(49, 130, 206, 0.05) 100%);
+  border: 1px solid rgba(49, 130, 206, 0.15);
   border-radius: 12px;
-  color: #741D2D;
+  color: #1e3a5f;
   font-family: 'Montserrat', sans-serif;
   font-weight: 500;
   font-size: 0.7rem;
@@ -205,16 +220,16 @@
   width: 35px;
   height: 35px;
   object-fit: contain;
-  filter: brightness(0) saturate(100%) invert(13%) sepia(45%) saturate(2289%) hue-rotate(329deg) brightness(91%) contrast(90%);
+  filter: brightness(0) saturate(100%) invert(18%) sepia(45%) saturate(1200%) hue-rotate(195deg) brightness(92%) contrast(90%);
   transition: all 0.3s ease;
 }
 
 .family-nav-btn:hover {
-  background: linear-gradient(135deg, #C97C5D 0%, #741D2D 100%);
+  background: linear-gradient(135deg, #3182ce 0%, #1e3a5f 100%);
   color: white;
   transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(201, 124, 93, 0.3);
-  border-color: #741D2D;
+  box-shadow: 0 6px 15px rgba(49, 130, 206, 0.3);
+  border-color: #1e3a5f;
 }
 
 .family-nav-btn:hover .family-nav-icon {
@@ -240,7 +255,7 @@
   box-shadow: 0 25px 50px rgba(0,0,0,0.15), 0 10px 25px rgba(0,0,0,0.1);
   transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
-  border: 3px solid rgba(201, 124, 93, 0.1);
+  border: 3px solid rgba(49, 130, 206, 0.1);
 }
 
 .drink-family::before {
@@ -250,7 +265,7 @@
   left: -2px;
   right: -2px;
   bottom: -2px;
-  background: linear-gradient(45deg, #741D2D, #C97C5D, #F8F2ED, #741D2D);
+  background: linear-gradient(45deg, #1e3a5f, #3182ce, #e8f4fc, #1e3a5f);
   background-size: 400% 400%;
   border-radius: 32px;
   z-index: -1;
@@ -266,8 +281,8 @@
 
 .drink-family:hover {
   transform: translateY(-15px) scale(1.02);
-  box-shadow: 0 35px 70px rgba(0,0,0,0.2), 0 20px 40px rgba(201, 124, 93, 0.3);
-  border-color: rgba(201, 124, 93, 0.6);
+  box-shadow: 0 35px 70px rgba(0,0,0,0.2), 0 20px 40px rgba(49, 130, 206, 0.3);
+  border-color: rgba(49, 130, 206, 0.6);
 }
 
 .drink-family:hover::before {
@@ -279,7 +294,7 @@
   position: relative;
   height: 600px;
   overflow: hidden;
-  background: linear-gradient(135deg, #F8F2ED 0%, #C97C5D 100%);
+  background: linear-gradient(135deg, #e8f4fc 0%, #3182ce 100%);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -332,7 +347,7 @@
 }
 
 .family-title {
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 3.8rem;
   font-weight: 800;
   font-family: 'Playfair Display', serif;
@@ -341,7 +356,7 @@
   text-shadow: 3px 3px 12px rgba(255,255,255,0.9), 2px 2px 6px rgba(0,0,0,0.4);
   margin: 0;
   line-height: 1.1;
-  background: linear-gradient(45deg, #741D2D, #4a1319, #741D2D);
+  background: linear-gradient(45deg, #1e3a5f, #4a1319, #1e3a5f);
   background-size: 200% 200%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -361,13 +376,13 @@
     background-position: 0% 50%;
   }
   100% { 
-    text-shadow: 4px 4px 16px rgba(255,255,255,1), 3px 3px 8px rgba(116, 29, 45, 0.6);
+    text-shadow: 4px 4px 16px rgba(255,255,255,1), 3px 3px 8px rgba(30, 58, 95, 0.6);
     background-position: 100% 50%;
   }
 }
 
 .family-subtitle {
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 1.3rem;
   font-weight: 500;
   font-family: 'Montserrat', sans-serif;
@@ -384,6 +399,85 @@
   background: white;
 }
 
+/* Ramadan simple layout */
+.menu-ramadan-container {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 8px;
+}
+.ramadan-decor {
+  position: relative;
+  overflow: hidden;
+}
+.ramadan-decor::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle at 30% 30%, rgba(30,58,95,0.03), transparent 30%), radial-gradient(circle at 70% 70%, rgba(49,130,206,0.02), transparent 40%);
+  pointer-events: none;
+}
+.ramadan-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: left;
+}
+.ramadan-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+.ramadan-ornament { width: 86px; height: 86px; display: inline-flex; align-items: center; justify-content: center; }
+.ramadan-arabic {
+  font-family: 'Amiri', 'Scheherazade', 'Georgia', serif;
+  font-size: 1.6rem;
+  color: #063049;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+}
+.ramadan-header + .ramadan-title { text-align: center; }
+
+/* Ensure the Ramadan header reads right-to-left where appropriate */
+.ramadan-decor { direction: rtl; }
+.ramadan-decor .ramadan-inner { direction: ltr; }
+.ramadan-title {
+  font-size: 2rem;
+  color: #063049;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+.ramadan-subtitle {
+  color: #0a5a7a;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.ramadan-text {
+  color: #223;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+.ramadan-choices { color: #0a5a7a; font-weight: 700; margin-bottom: 18px; }
+.ramadan-lists { display: flex; gap: 30px; flex-wrap: wrap; }
+.ramadan-section { flex: 1 1 300px; min-width: 260px; }
+.ramadan-section-title { font-size: 1.1rem; color: #063049; margin-bottom: 8px; font-weight: 700; }
+.ramadan-items { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 18px; }
+.ramadan-item { padding: 6px 0; position: relative; color: #2b3b45; }
+.ramadan-item::before { content: '\25A1'; display: inline-block; width: 20px; color: #0a5a7a; margin-right: 8px; }
+.ramadan-image-wrap { margin-top: 30px; text-align: center; }
+.ramadan-image { max-width: 420px; width: 100%; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+
+/* Small responsive tweaks */
+@media (max-width: 900px) {
+  .ramadan-items { columns: 1; }
+  .family-header { height: 360px; padding: 30px; }
+}
+
 .family-items-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -395,7 +489,7 @@
   padding: 25px;
   background: #FEFEFE;
   border-radius: 15px;
-  border: 1px solid rgba(201, 124, 93, 0.1);
+  border: 1px solid rgba(49, 130, 206, 0.1);
   transition: all 0.3s ease;
   position: relative;
   overflow: hidden;
@@ -408,7 +502,7 @@
   left: 0;
   width: 4px;
   height: 100%;
-  background: linear-gradient(to bottom, #741D2D, #C97C5D);
+  background: linear-gradient(to bottom, #1e3a5f, #3182ce);
   transform: scaleY(0);
   transition: transform 0.3s ease;
 }
@@ -416,7 +510,7 @@
 .family-item:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-  border-color: rgba(201, 124, 93, 0.3);
+  border-color: rgba(49, 130, 206, 0.3);
 }
 
 .family-item:hover::before {
@@ -426,7 +520,7 @@
 .family-item-name {
   font-size: 1.1rem;
   font-weight: 600;
-  color: #741D2D;
+  color: #1e3a5f;
   margin-bottom: 8px;
   font-family: 'Montserrat', sans-serif;
   letter-spacing: 0.5px;
@@ -435,7 +529,7 @@
 .family-item-price {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #C97C5D;
+  color: #3182ce;
   margin-bottom: 12px;
   font-family: 'Montserrat', sans-serif;
 }
@@ -471,7 +565,7 @@
   font-family: 'Playfair Display', serif;
   font-size: 2.2rem;
   font-weight: 600;
-  color: #741D2D;
+  color: #1e3a5f;
   text-align: center;
   margin-bottom: 40px;
   text-transform: uppercase;
@@ -487,12 +581,12 @@
   transform: translateX(-50%);
   width: 60px;
   height: 3px;
-  background: linear-gradient(90deg, #741D2D, #C97C5D);
+  background: linear-gradient(90deg, #1e3a5f, #3182ce);
   border-radius: 2px;
 }
 
 .boissons-category-subtitle {
-  color: #8B4513;
+  color: #4a5568;
   font-size: 1.2rem;
   font-weight: 400;
   font-family: 'Lato', sans-serif;
@@ -509,12 +603,12 @@
   margin-bottom: 40px;
   border-radius: 15px;
   box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-  border: 1px solid rgba(201, 124, 93, 0.1);
+  border: 1px solid rgba(49, 130, 206, 0.1);
 }
 
 .boissons-navigation-title {
   text-align: center;
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 1.4rem;
   font-weight: 600;
   font-family: 'Playfair Display', serif;
@@ -552,13 +646,13 @@
   align-items: center;
   gap: 8px;
   padding: 15px 10px;
-  background: #F8F2ED;
-  border: 2px solid rgba(201, 124, 93, 0.2);
+  background: #e8f4fc;
+  border: 2px solid rgba(49, 130, 206, 0.2);
   border-radius: 15px;
   cursor: pointer;
   transition: all 0.3s ease;
   text-decoration: none;
-  color: #741D2D;
+  color: #1e3a5f;
   font-family: 'Lato', sans-serif;
   font-size: 0.75rem;
   font-weight: 600;
@@ -580,7 +674,7 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: brightness(0) saturate(100%) invert(13%) sepia(45%) saturate(2289%) hue-rotate(329deg) brightness(91%) contrast(90%);
+  filter: brightness(0) saturate(100%) invert(18%) sepia(45%) saturate(1200%) hue-rotate(195deg) brightness(92%) contrast(90%);
   transition: all 0.3s ease;
 }
 
@@ -590,11 +684,11 @@
 }
 
 .boissons-family-btn:hover {
-  background: linear-gradient(135deg, #C97C5D 0%, #741D2D 100%);
+  background: linear-gradient(135deg, #3182ce 0%, #1e3a5f 100%);
   color: white;
   transform: translateY(-2px);
-  box-shadow: 0 6px 15px rgba(201, 124, 93, 0.3);
-  border-color: #741D2D;
+  box-shadow: 0 6px 15px rgba(49, 130, 206, 0.3);
+  border-color: #1e3a5f;
 }
 
 .boissons-family-btn:hover .family-icon img {
@@ -614,7 +708,7 @@
   position: relative;
   min-height: 450px;
   margin-bottom: 30px;
-  border: 1px solid rgba(201, 124, 93, 0.1);
+  border: 1px solid rgba(49, 130, 206, 0.1);
 }
 
 .boissons-item:nth-child(even) .item-main {
@@ -623,8 +717,8 @@
 
 .boissons-item:hover {
   transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 25px 50px rgba(0,0,0,0.15), 0 10px 25px rgba(201, 124, 93, 0.2);
-  border-color: rgba(201, 124, 93, 0.3);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15), 0 10px 25px rgba(49, 130, 206, 0.2);
+  border-color: rgba(49, 130, 206, 0.3);
 }
 
 .item-main {
@@ -667,7 +761,7 @@
 
 .item-name {
   font-weight: 700;
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 1.8rem;
   letter-spacing: 1px;
   margin-bottom: 15px;
@@ -675,7 +769,7 @@
 }
 
 .item-components {
-  color: #C97C5D;
+  color: #3182ce;
   font-size: 1rem;
   line-height: 1.6;
   margin-bottom: 20px;
@@ -697,7 +791,7 @@
 
 .item-price {
   font-weight: 700;
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 1.4rem;
   margin-top: auto;
   text-align: right;
@@ -1132,7 +1226,7 @@
   z-index: 100;
   background: rgba(255, 255, 255, 0.98);
   backdrop-filter: blur(20px);
-  border-bottom: 2px solid rgba(116, 29, 45, 0.2);
+  border-bottom: 2px solid rgba(30, 58, 95, 0.2);
   box-shadow: 0 4px 20px rgba(0,0,0,0.1);
   margin: 0;
   padding: 0;
@@ -1154,7 +1248,7 @@
 .sticky-family-nav-title {
   font-family: 'Playfair Display', 'Times New Roman', serif;
   font-size: 1.2rem;
-  color: #741D2D;
+  color: #1e3a5f;
   margin: 0 0 15px 0;
   text-align: center;
   text-transform: uppercase;
@@ -1181,14 +1275,14 @@
   align-items: center;
   justify-content: center;
   background: rgba(255, 255, 255, 0.9);
-  border: 2px solid rgba(201, 124, 93, 0.3);
+  border: 2px solid rgba(49, 130, 206, 0.3);
   border-radius: 10px;
   padding: 10px 8px;
   cursor: pointer;
   transition: all 0.3s ease;
   min-height: 60px;
   text-decoration: none;
-  color: #8b7355;
+  color: #4a5568;
   font-size: 0.75rem;
   font-weight: 600;
   text-align: center;
@@ -1198,10 +1292,10 @@
 }
 
 .sticky-family-nav-btn:hover {
-  background: rgba(201, 124, 93, 0.1);
-  border-color: #c97c5d;
+  background: rgba(49, 130, 206, 0.1);
+  border-color: #3182ce;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(201, 124, 93, 0.2);
+  box-shadow: 0 4px 12px rgba(49, 130, 206, 0.2);
 }
 
 .sticky-family-nav-icon {
@@ -1307,7 +1401,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(45deg, rgba(201, 124, 93, 0.1), rgba(212, 175, 55, 0.1));
+  background: linear-gradient(45deg, rgba(49, 130, 206, 0.1), rgba(212, 175, 55, 0.1));
   z-index: 1;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -1368,7 +1462,7 @@
 /* Ligne supprimée comme demandé */
 
 .item-components {
-  color: #8b7355;
+  color: #4a5568;
   font-size: 0.85rem;
   line-height: 1.5;
   margin-bottom: 18px;
@@ -1395,7 +1489,7 @@
 
 .item-price {
   font-weight: 700;
-  color: #741D2D;
+  color: #1e3a5f;
   font-size: 1.7rem;
   position: relative;
   text-align: right;
@@ -1814,4 +1908,39 @@
   .item-price {
     font-size: 1.2rem;
   }
-} 
+}
+
+/* Scroll to Top Button */
+.scroll-to-top-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+  color: white;
+  border: 3px solid #fff;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(139, 69, 19, 0.4);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  opacity: 0.9;
+  padding: 0;
+}
+
+.scroll-to-top-btn:hover {
+  background: linear-gradient(135deg, #A0522D 0%, #CD853F 100%);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(139, 69, 19, 0.6);
+  opacity: 1;
+}
+
+.scroll-to-top-btn:active {
+  transform: translateY(-1px) scale(1.02);
+}

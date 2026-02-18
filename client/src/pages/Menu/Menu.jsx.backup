@@ -424,15 +424,15 @@ const platsData = {
         description: 'Lasagne maison gratinée à la bolognaise.',
       },
       { 
-        name: 'Risotto aux Fruits de Mer', 
+        name: 'Risotto au Poulet & Sésame', 
         price: '160 MAD', 
-        components: 'Risotto, fruits de mer, crème de bisque',
-        description: 'Risotto aux fruits de mer avec crème de bisque.',
+        components: 'Poulet croustillant recouvert d’un glaçage sucré au sésame, servi sur un lit de riz cuit à la vapeur, garni de graines de sésame et de ciboules.',
+        description: 'Risotto au Poulet & Sésame avec crème de bisque.',
       },
       { 
-        name: 'Risotto à la Crème de Truffe & Champignons', 
+        name: 'Risotto au Poulet Épicé avec Noix de Cajou', 
         price: '170 MAD', 
-        components: 'Risotto, crème de truffe, champignons',
+        components: 'poulet sautés dans une sauce épicée au piment, avec des noix de cajou et des légumes, servis avec du riz parfumé.',
         description: 'Risotto à la crème de truffe et champignons.',
       },
       { 
